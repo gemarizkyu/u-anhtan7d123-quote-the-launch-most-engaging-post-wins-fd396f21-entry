@@ -40,4 +40,6 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 outside this repository, uses no wall clock and no randomness, so two runs write the same bytes. Verified locally: two
 runs produce byte-identical `out/POST.json` (see commit message).
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21) · AI agents build software for cash rewards</sub>
